@@ -1,0 +1,11 @@
+train: train/images
+val: valid/images
+nc: 7
+names:
+  - alligator crack
+  - block crack
+  - longitudinal crack
+  - other corruption
+  - pothole
+  - repair
+  - transverse crack
